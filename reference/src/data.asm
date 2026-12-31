@@ -4,8 +4,6 @@ format ELF64
 
 include 'bf.inc'
 
-public bf_src
-public src_len
 public tape
 
 public err_matching_brackets
@@ -16,8 +14,6 @@ public err_read
 public err_read_len
 
 section '.data' writeable
-	bf_src file 'main.bf'
-	src_len = $ - bf_src
 	tape db TAPE_SIZE dup 0 ; TAPE_SIZE copies of 0
 
 	; error messages

@@ -11,8 +11,6 @@ extrn error_matching_brackets
 extrn error_bounds
 extrn error_read
 
-extrn bf_src
-extrn src_len
 extrn tape
 
 extrn err_matching_brackets
@@ -159,7 +157,7 @@ find_matching_start:
 	dec r13
 
 	; check if we went out of bounds
-	cmp r13, bf_src
+	cmp r13, rbx
 	jb error_matching_brackets
 
 	cmp byte [r13], OP_LOOP_END

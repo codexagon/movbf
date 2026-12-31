@@ -12,7 +12,7 @@ build/interpreter.o: src/interpreter.asm src/bf.inc
 	fasm $< $@
 	# fasm src/interpreter.asm build/interpreter.o
 
-build/data.o: src/data.asm src/bf.inc main.bf
+build/data.o: src/data.asm src/bf.inc
 	fasm $< $@
 	# fasm src/data.asm build/data.o
 
